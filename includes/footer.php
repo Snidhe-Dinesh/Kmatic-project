@@ -15,10 +15,10 @@
       <div class="footer-section">
         <h4>Quick Link</h4>
         <ul>
-          <li><a href="#">Home</a></li>
+          <li><a href="index.php">Home</a></li>
           <li><a href="#">About Us</a></li>
           <li><a href="#">Devices</a></li>
-          <li><a href="#">Blogs</a></li>
+          <li><a href="contact.php">contact</a></li>
         </ul>
       </div>
 
@@ -49,7 +49,7 @@
 
       <div class="footer-section-large">
       <h4>Cities</h4>
-      <div class="d-flex">
+      <div class="d-footer-flex">
         <div>
         <ul>
           <li><img class="me-2" src="bootstrap/images/footer-icon.png" alt=""> Mandeshi Cabs in <a class="footer-link" href="">Satara</a></li>
@@ -91,7 +91,28 @@
       document.querySelector(`.tab[onclick="showTab('${tabId}')"]`).classList.add('active');
       document.getElementById(tabId).classList.add('active');
     }
+    document.addEventListener("DOMContentLoaded", () => {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      console.log("Observed:", entry.target);
+      if (entry.isIntersecting) {
+        console.log("Showing:", entry.target); 
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    threshold: 0.1
+  });
+
+  document.querySelectorAll('.fade-in-on-scroll').forEach(el => {
+    observer.observe(el);
+  });
+});
+
   </script>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
 
 </body>
 </html>

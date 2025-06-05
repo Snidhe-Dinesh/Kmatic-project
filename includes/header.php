@@ -12,9 +12,12 @@
   
 </head>
 <body>
-<nav>
+<nav class="navbar navbar-expand-lg">
     <div><img src="bootstrap/images/logo-kmatic.png" class="logo"></div>
-   <div>   <a class="nav-links" href="#">Home</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+   <div class="collapse navbar-collapse" id="navbarNav">   <a class="nav-links" href="index.php">Home</a>
       <div class="dropdown">
     <a href="#" class="dropbtn">Locations ▾</a>
     <div class="dropdown-content">
