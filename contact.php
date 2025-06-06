@@ -75,7 +75,7 @@
             </div>
 
 
-            <button class="submit-btn">Submit</button>
+            <button class="submit-btn btn-slide">Submit</button>
         </div>
 
 </section>

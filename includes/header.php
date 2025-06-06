@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="bootstrap/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
 
   
   
@@ -21,10 +23,10 @@
       <div class="dropdown">
     <a href="#" class="dropbtn">Locations ▾</a>
     <div class="dropdown-content">
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="City" /> Mumbai</a>
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="City" /> Pune</a>
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="City" /> Nagpur</a>
-      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="City" /> Nashik</a>
+      <a href="#"><img src="bootstrap/images/location.png" alt="City" /> Mumbai</a>
+      <a href="#"><img src="bootstrap/images/location.png" alt="City" /> Pune</a>
+      <a href="#"><img src="bootstrap/images/location.png" alt="City" /> Nagpur</a>
+      <a href="#"><img src="bootstrap/images/location.png" alt="City" /> Nashik</a>
     </div></div>
   </div>
     </nav>

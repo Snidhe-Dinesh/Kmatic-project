@@ -2,14 +2,12 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
+ }
 
 body {
+  font-family: 'Poppins', sans-serif;
   color: #333;
 }
-
-
 
 .logo {
   width: 100%;
@@ -26,13 +24,13 @@ nav {
   align-items: center;}
 
 .nav-links {
+
   text-decoration: none;
   margin-left: 20px;
   color: rgb(0, 0, 0);
   font-weight: 500;
-  padding: 8px 14px;
+  padding: 6px 14px;
   border-radius: 6px;
-
   transition: background 0.3s;
 }
 .nav-links:hover{
@@ -56,13 +54,19 @@ nav {
   width: 75%;
   top: 50%;
 }
-
+.d-center{
+  display: flex;
+  text-align: center !important;
+  justify-content: space-around;
+}
 .left-content {
+  font-size: 15px;
   max-width: 600px;
   text-align: justify;
 }
 
 .right-form {
+  transition: transform 0.5s ease;
   background: white;
   color: #333;
   border-radius: 8px;
@@ -143,7 +147,6 @@ nav {
 .home-tab-button {
   width: 100%;
   padding: 6px;
-  background-color: #FF6501;
   border: none;
   color: white;
   font-weight: bold;
@@ -160,18 +163,20 @@ nav {
 .container-div p {
   margin-bottom: 30px;
   max-width: 800px;
-  font-size: 16px;
+  font-size: 14px;
   color: #181A2A;
 }
 
 
 
 .about-cards .card h3 {
-  font-size: 28px;
-  color: #0288d1;
+  font-weight: 600;
+    margin-top: 9px;
+    font-size: 25px;
+    color: #0288d1;
 }
 .about-cards .card label {
-  font-size: 17px;
+  font-size: 14px;
   color: #181A2A99;
 }
 .about-cards .card p {
@@ -202,10 +207,16 @@ nav {
   background: white;
   color: #333;
   padding: 20px;
-
+  /* transition: 0.3s; */
+  transition: transform 0.5s ease;
   border-radius: 8px;
   text-align: left;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.testimonial:hover{
+  transform: scale(1.05);
+  /* transform: translateY(-10px); */
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
 }
 
 .testimonial img {
@@ -236,12 +247,14 @@ nav {
   color: #888;
 }
 
+
 .contact-img{
   object-fit: cover;
   height: 500px;
   width: 100%;
 
 }
+
 .text ul li{
   text-align: left;
   padding-left: 15px; line-height: 1.8;
@@ -263,6 +276,21 @@ nav {
     box-shadow: 0 9px 11px -6px rgba(0, 0, 0,0.3)}
 
 @media (min-width: 992px) {
+  .right-form:hover {
+    transform: scale(1.04);
+  
+  }
+ 
+  .contact-img{
+    filter: grayscale(100%);
+    object-fit: cover;
+    height: 500px;
+    width: 100%;
+  
+  }
+  .container-div:hover .contact-img {
+    filter: grayscale(0%);
+  }
   
   .car-info img {
     width: 100%;
@@ -294,7 +322,7 @@ nav {
     display: flex;
   }
   .footer-section {
-    min-width: 150px;
+    min-width: 100px;
   }
   .footer-logo {
     max-width: 195px;
@@ -324,7 +352,7 @@ nav {
   .car-details h4 {
     font-weight: 600;
     margin: 0 0 5px;
-    font-size: 22px !important;
+    font-size: 21px !important;
     color: #222;
 }
   .car-info {
@@ -378,7 +406,7 @@ nav {
   font-weight: 500;
   text-decoration: none;
   position: relative;
-  padding: 8px 14px;
+  padding: 6px 14px;
   border-radius: 6px;
   margin-left: 20px;
 
@@ -394,7 +422,7 @@ nav {
   display: none;
   position: absolute;
   top: 100%;
-  margin-top: 8px;
+  margin-top: 5px;
   background: white;
   min-width: 200px;
   border-radius: 10px;
@@ -403,7 +431,9 @@ nav {
   z-index: 1000;
   overflow: hidden;
 }
-
+label,p{
+  font-size: 15px;
+}
 .dropdown-content a {
   display: flex;
   align-items: center;
@@ -468,7 +498,7 @@ footer {
 
 .footer-links {
   display: flex;
-  gap: 23px;
+  gap: 18px;
   flex: 1;
   flex-wrap: wrap;
 }
@@ -508,7 +538,7 @@ footer {
 }
 
 .footer-section ul li a:hover,.footer-section-large ul li a:hover {
-  color: #fff;
+  color: #706d6d;
 }
 
 .footer-section ul li i,.footer-section-large ul li i {
@@ -588,7 +618,6 @@ footer {
 }
 
 .car-price button {
-  background: linear-gradient(to right, #FF6501, #ff9900);
   color: white;
   border: none;
   padding: 8px 16px;
@@ -598,7 +627,6 @@ footer {
 }
 .car-price a {
   text-decoration: none;
-  background: linear-gradient(to right, #FF6501, #ff9900);
   color: white;
   border: none;
   padding: 8px 16px;
@@ -665,21 +693,8 @@ footer {
   margin-bottom: 20px;
 }
 
-.top-bar-button {
-  font-weight: 600;
-  border: 1px solid #d4cece;
-  padding: 6px 16px;
-  background: #ffffff;
-  cursor: pointer;
-  transition: background 0.3s;
 
-}
-.top-bar-button:hover {
-  transition: background 0.3s;
 
-  background: #e8e5e5;
-
-}
 .result-count {
   font-weight: 500;
   font-size: 15px;
@@ -742,7 +757,7 @@ footer {
   margin-top: 5px;
   font-weight: 700;
   font-size: 20px;
-  margin-bottom: 10px;
+  margin-bottom: 15px;
 }
 .d-end p{
 margin-bottom: 10px;
@@ -750,7 +765,7 @@ margin-bottom: 10px;
 .form-box label {
   margin: 10px 0;
   font-weight: 500;
-  font-size: 16px;
+  font-size: 15px;
 }
 
 .form-group {
@@ -774,7 +789,6 @@ width: 100%;  padding: 10px;
 }
 
 .submit-btn {
-  background: #FF6501;
   color: white;
   border: none;
   padding: 6px 45px;
@@ -786,12 +800,12 @@ width: 100%;  padding: 10px;
   transition: background 0.3s;
 
 }
-.submit-btn:hover {
+/* .submit-btn:hover {
   transition: background 0.3s;
 
   background: #ff9901;
 
-}
+} */
 
 .right-panel {
   flex: 1;
@@ -866,6 +880,7 @@ width: 100%;  padding: 10px;
 }
 
 .card-tabs {
+  margin-top: 20px;
   display: flex;
   gap: 10px;
   margin-bottom: 15px;
@@ -958,14 +973,18 @@ select:focus {
   font-size: 15px;
   margin-top: 4px;
 }
-
+.about-cards .card:hover{
+   transform: translateY(-10px);
+}
+.about-cards .card{
+  transition: transform 0.5s ease;
+}
 .confirm-btn {
  
   width: 100%;
-  background: linear-gradient(to right, #FF6501, #ff9900);
   color: white;
   border: none;
-  padding: 9px 16px;
+  padding: 8px 16px;
   border-radius: 6px;
   font-weight: bold;
   cursor: pointer;
@@ -1055,7 +1074,7 @@ select:focus {
     gap: 30px;
   }
   .footer-logo img {
-    width: 130px;
+    width: 80px;
     margin-bottom: 15px;
   }
   .car-img{
@@ -1105,7 +1124,7 @@ select:focus {
 }
 @media (min-width: 1025px) and (max-width: 1440px) {
   .footer-logo img {
-    width: 130px;
+    width: 80px;
     margin-bottom: 10px;
   }
   .car-img{
@@ -1122,7 +1141,7 @@ select:focus {
   display: flex
 ;
   background: white;
-  padding: 20px;
+  padding: 10px;
   box-shadow: 0 4px 10px rgb(0 0 0 / 24%);  flex-direction: row;
   align-items: center;
 }
@@ -1142,7 +1161,7 @@ select:focus {
   .container-div h2 {
     font-weight: 600;
     margin-bottom: 15px;
-    font-size: 37px;
+    font-size: 33px;
   }
   .navbar{
     padding: 7px 90px;
@@ -1155,7 +1174,7 @@ select:focus {
 }
 @media (min-width: 1441px) and (max-width: 1920px) {
   .footer-logo img {
-    width: 130px;
+    width: 80px;
     margin-bottom: 10px;
   }
   .car-img{
@@ -1172,7 +1191,7 @@ select:focus {
   display: flex
 ;
   background: white;
-  padding: 20px;
+  padding: 10px;
   box-shadow: 0 4px 10px rgb(0 0 0 / 24%);  flex-direction: row;
   align-items: center;
 }
@@ -1194,7 +1213,7 @@ select:focus {
   .container-div h2 {
     font-weight: 600;
     margin-bottom: 15px;
-    font-size: 37px;
+    font-size: 33px;
   }
   .navbar{
     padding: 7px 90px;
@@ -1207,7 +1226,7 @@ select:focus {
 }
 @media (min-width: 1921px) {
   .footer-logo img {
-    width: 130px;
+    width: 80px;
     margin-bottom: 10px;
   }
   .car-img{
@@ -1224,7 +1243,7 @@ select:focus {
   display: flex
 ;
   background: white;
-  padding: 20px;
+  padding: 10px;
   box-shadow: 0 4px 10px rgb(0 0 0 / 24%);  flex-direction: row;
   align-items: center;
 }
@@ -1244,7 +1263,7 @@ select:focus {
   .container-div h2 {
     font-weight: 600;
     margin-bottom: 15px;
-    font-size: 37px;
+    font-size: 33px;
   }
   .navbar{
     padding: 7px 90px;
@@ -1254,4 +1273,67 @@ select:focus {
  
    padding: 50px 130px;
  }
+}
+.btn-slide {
+  background: linear-gradient(to right, #FF6501, #ff9900);  transition: all 0.3s ease;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-slide::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.2);
+  transition: all 0.4s;
+}
+
+.btn-slide:hover::before {
+  left: 100%;
+}
+/* .top-bar-button {
+  font-weight: 600;
+  border: 1px solid #d4cece;
+  padding: 6px 16px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: background 0.3s;
+
+} */
+.top-bar-button {
+  border-radius: 5px;
+font-weight: 500;
+  font-size: 14px;
+  padding: 6px 15px;
+  background: transparent;
+  color: #000000;
+  border: 1px solid #908f8fa2;
+  position: relative;
+  z-index: 1;
+}
+
+.top-bar-button::after {
+  border-radius: 5px;
+
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  background: #636262ee;
+  z-index: -1;
+  transition: 0.3s ease;
+}
+
+.top-bar-button:hover {
+  color: rgb(255, 255, 255);
+}
+
+.top-bar-button:hover::after {
+  width: 100%;
 }

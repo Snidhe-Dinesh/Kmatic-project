@@ -39,7 +39,7 @@
                 </div>
                 <div class="car-price">
                     <div class="amount">₹2,500.00</div>
-                    <a href="booking.php">Book Now</a>
+                    <a class="btn-slide" href="booking.php">Book Now</a>
                 </div>
             </div>
 
@@ -54,7 +54,7 @@
                 </div>
                 <div class="car-price">
                     <div class="amount">₹2,500.00</div>
-                    <a href="booking.php">Book Now</a>
+                    <a class="btn-slide" href="booking.php">Book Now</a>
                 </div>
             </div>
             <div class="car-card">
@@ -68,7 +68,7 @@
                 </div>
                 <div class="car-price">
                     <div class="amount">₹2,500.00</div>
-                    <button>Book Now</button>
+                    <a class="btn-slide">Book Now</a>
                 </div>
             </div>
             <div class="car-card">
@@ -82,7 +82,7 @@
                 </div>
                 <div class="car-price">
                     <div class="amount">₹2,500.00</div>
-                    <button>Book Now</button>
+                    <a class="btn-slide">Book Now</a>
                 </div>
             </div>
 

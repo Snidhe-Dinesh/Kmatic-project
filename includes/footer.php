@@ -21,22 +21,6 @@
           <li><a href="contact.php">contact</a></li>
         </ul>
       </div>
-
-      <div class="footer-section">
-        <h4>Contact Us</h4>
-        <ul>
-          <li><a href="#"><i class="fas fa-phone-alt"></i> +91 9876543210</a></li>
-          <li><a href="#"><i class="fas fa-envelope"></i> kmaticcabs@gmail.com</a></li>
-        </ul>
-        <h4 class="mt-3">OUR OFFICE</h4>
-        <ul>
-        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Market Place, Alsa Bazar 78712</a></li>
-
-        </ul>
-
-
-      </div>
-
       <div class="footer-section">
         <h4>Support</h4>
         <ul>
@@ -46,6 +30,22 @@
           <li><a href="#">Contact</a></li>
         </ul>
       </div>
+      <div class="footer-section">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="bi bi-telephone"></i> +91 9876543210</li>
+          <li><i class="bi bi-envelope"></i> kmaticcabs@gmail.com</li>
+        </ul>
+        <h4 class="mt-3">OUR OFFICE</h4>
+        <ul>
+        <li><i class="bi bi-geo-alt-fill"></i> Market Place, Alsa Bazar 78712</li>
+
+        </ul>
+
+
+      </div>
+
+     
 
       <div class="footer-section-large">
       <h4>Cities</h4>
@@ -109,7 +109,39 @@
     observer.observe(el);
   });
 });
+// -----
+const counters = document.querySelectorAll('.about-cards .card h3');
+    let started = false;
 
+    function startCount(counter) {
+      const target = parseFloat(counter.getAttribute('data-value'));
+      const suffix = counter.getAttribute('data-suffix');
+      let current = 0;
+
+      const increment = target > 10 ? target / 100 : 0.1;
+
+      const interval = setInterval(() => {
+        current += increment;
+
+        if (current >= target) {
+          counter.innerText = (Math.round(target * 10) / 10) + suffix;
+          clearInterval(interval);
+        } else {
+          counter.innerText =
+            (target > 10
+              ? Math.round(current)
+              : current.toFixed(1)) + suffix;
+        }
+      }, 20);
+    }
+
+    window.addEventListener('scroll', () => {
+      const top = counters[0].getBoundingClientRect().top;
+      if (top < window.innerHeight && !started) {
+        counters.forEach(c => startCount(c));
+        started = true;
+      }
+    });
   </script>
   <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
 

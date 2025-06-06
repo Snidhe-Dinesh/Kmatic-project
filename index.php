@@ -37,7 +37,7 @@
                     <select>
                         <option>Drop Location</option>
                     </select>
-                    <button class="home-tab-button">Go</button>
+                    <button class="home-tab-button btn-slide">Go</button>
                 </div>
                 <div id="outStation" class="tab-pane">
                     <select>
@@ -45,8 +45,9 @@
                     </select>
                     <input type="date" />
                     <input type="date" />
-                    <button class="home-tab-button">Search</button>
+                    <button class="home-tab-button btn-slide">Search</button>
                 </div>
+                
             </div>
         </div>
     </div>
@@ -54,31 +55,31 @@
 
 <section class="container-div fade-in-on-scroll">
     <h2>Know about us</h2>
-    <p>
+<div class="d-center">    <p>
         Kmatic Cabs is your ideal travel partner for cabs across Maharashtra. Choose from one-way, outstation, and
         airport rides — tailored for you!
     </p>
-
+</div>
     <div class="about-cards">
         <div class="card">
-            <div><label for="">Customers</label>
-                <h3>10K+</h3>
+            <div><label for="" class="fw-bold">Customers</label>
+                <h3 data-value="10" data-suffix="K+">0</h3>
                 <p>Happy Customers</p>
             </div>
             <div> <img src="bootstrap/images/service-icon1.png" alt="Customers Icon">
             </div>
         </div>
         <div class="card">
-            <div><label for="">Experience</label>
-                <h3>12+</h3>
+            <div><label for="" class="fw-bold">Experience</label>
+                <h3 class="counter" data-value="12" data-suffix="+">0</h3>
                 <p>Years of Experience</p>
             </div>
             <div> <img src="bootstrap/images/service-icon2.png" alt="Customers Icon">
             </div>
         </div>
         <div class="card">
-            <div><label for="">Team</label>
-                <h3>20+</h3>
+            <div><label for="" class="fw-bold">Team</label>
+                <h3 class="counter" data-value="20" data-suffix="+">0</h3>
                 <p>Strong Team</p>
             </div>
             <div> <img src="bootstrap/images/service-icon3.png" alt="Customers Icon">
@@ -86,8 +87,8 @@
 
         </div>
         <div class="card">
-            <div><label for="">Rating</label>
-                <h3>4.7/5</h3>
+            <div><label for="" class="fw-bold">Rating</label>
+                <h3 class="counter" data-value="4.7" data-suffix="/5">0</h3>
                 <p>Google Rating</p>
             </div>
             <div> <img src="bootstrap/images/service-icon4.png" alt="Customers Icon">

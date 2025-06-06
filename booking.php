@@ -71,7 +71,7 @@
                 </div>
 
 
-                <button class="submit-btn">Submit</button>
+                <button class="submit-btn btn-slide">Submit</button>
             </div>
 
 
@@ -117,7 +117,7 @@
                     </div>
                     <div class="payment-amount">₹ 11500</div>
                 </label>
-                <div class="payment-div"> <button class="confirm-btn">Pay & Confirm Now</button>
+                <div class="payment-div"> <button class="confirm-btn btn-slide">Pay & Confirm Now</button>
                 </div>
             </div>
         </div>
